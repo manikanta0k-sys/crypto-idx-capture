@@ -1,5 +1,2 @@
-# TriSignal Full Chart V4
-
-Replace index.html in your GitHub Pages repository with the one in this ZIP. No other files are required.
-
-Copy a clean 1-minute chart screenshot and paste. The entire image is scanned and displayed without crop or overlays. The engine estimates a regular candle grid, checks unreadable slots and only calculates the three indicators from the latest uninterrupted sequence of at least 44 completed candles, excluding the rightmost candle. If that is unavailable, WAIT shows why. Percentages are heuristic evidence, not calibrated probabilities. Demo only. Capture time is assumed to be paste time. No actual platform price feed or automated orders.
+# Crypto IDX Time Machine PWA
+Demo only. Extract the ZIP and upload the files to the root of a new GitHub repository. Settings > Pages > Deploy from a branch > main > /(root) > Save. Once a live HTTPS link is shown, open it in iPhone Chrome > Share > Add to Home Screen. The first online load caches the app for offline use. Historical data is still required for real-data analysis. No live trading connection.
